@@ -1,9 +1,9 @@
 {
- "surum": "12.12.2026 23:01 · 75e39a0",
- "commit": "75e39a0",
+ "surum": "12.12.2026 23:10 · a2cd3fd",
+ "commit": "a2cd3fd",
  "taban": "aa0ac6d",
  "motor": "4.7.1",
- "dosya": "yama-75e39a0.pck",
- "boyut": 36832,
- "sha256": "42b9849940ea514627e1a51c342a82f4bd49bdca3944eb4f89d40ad52008781e"
+ "dosya": "yama-a2cd3fd.pck",
+ "boyut": 157772,
+ "sha256": "459dc19acc0ab67c3031b3fdf34fd42cb062aab66ee8320a7a5acd4fa185c0c3"
 }
