@@ -1,29 +1,29 @@
 {
- "surum": "25.12.2026 11:26 · 510a7c7",
- "commit": "510a7c7",
+ "surum": "25.12.2026 11:59 · a2d6f1e",
+ "commit": "a2d6f1e",
  "taban": "aa0ac6d",
  "motor": "4.7.1",
- "dosya": "yama-510a7c7-aa0ac6d.pck",
- "boyut": 84843480,
- "sha256": "d585bdd29cd89c203d2da2ff680b09784c778188a6dcfbdfb1959e69e77e0afd",
+ "dosya": "yama-a2d6f1e-aa0ac6d.pck",
+ "boyut": 85207000,
+ "sha256": "ee403563fe76a5462e54cd7dfcf8240f68ebc2d7e3c4bec63b075be5d123f010",
  "tabanlar": {
   "aa0ac6d": {
-   "surum": "25.12.2026 11:26 · 510a7c7",
-   "commit": "510a7c7",
+   "surum": "25.12.2026 11:59 · a2d6f1e",
+   "commit": "a2d6f1e",
    "taban": "aa0ac6d",
    "motor": "4.7.1",
-   "dosya": "yama-510a7c7-aa0ac6d.pck",
-   "boyut": 84843480,
-   "sha256": "d585bdd29cd89c203d2da2ff680b09784c778188a6dcfbdfb1959e69e77e0afd"
+   "dosya": "yama-a2d6f1e-aa0ac6d.pck",
+   "boyut": 85207000,
+   "sha256": "ee403563fe76a5462e54cd7dfcf8240f68ebc2d7e3c4bec63b075be5d123f010"
   },
   "398bc6b": {
-   "surum": "25.12.2026 11:26 · 510a7c7",
-   "commit": "510a7c7",
+   "surum": "25.12.2026 11:59 · a2d6f1e",
+   "commit": "a2d6f1e",
    "taban": "398bc6b",
    "motor": "4.7.1",
-   "dosya": "yama-510a7c7-398bc6b.pck",
-   "boyut": 30571108,
-   "sha256": "c6adb0e2d3c9040e85a7015d5798cc510a5edbaf3e163d803cb8763f9416f6b9"
+   "dosya": "yama-a2d6f1e-398bc6b.pck",
+   "boyut": 30934628,
+   "sha256": "efcf70e7c340f084e36932bdf606100acf0d797fe3ab50458ae1ef4a00da9232"
   }
  }
 }
