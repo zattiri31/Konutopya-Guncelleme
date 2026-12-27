@@ -1,20 +1,20 @@
 {
- "surum": "27.12.2026 18:57 · 81e8ebe",
- "commit": "81e8ebe",
+ "surum": "28.12.2026 00:18 · 892d62d",
+ "commit": "892d62d",
  "taban": "398bc6b",
  "motor": "4.7.1",
- "dosya": "yama-81e8ebe-398bc6b.pck",
- "boyut": 61668732,
- "sha256": "5cd86e8be4d8bf6bbddca29813520ccf80c9683e4f183137ca13bb42655ab31b",
+ "dosya": "yama-892d62d-398bc6b.pck",
+ "boyut": 63566672,
+ "sha256": "e242c43e5b5e9aa88dea8a50272c1b8ac487380c367d96969b3347dcd0fef398",
  "tabanlar": {
   "398bc6b": {
-   "surum": "27.12.2026 18:57 · 81e8ebe",
-   "commit": "81e8ebe",
+   "surum": "28.12.2026 00:18 · 892d62d",
+   "commit": "892d62d",
    "taban": "398bc6b",
    "motor": "4.7.1",
-   "dosya": "yama-81e8ebe-398bc6b.pck",
-   "boyut": 61668732,
-   "sha256": "5cd86e8be4d8bf6bbddca29813520ccf80c9683e4f183137ca13bb42655ab31b"
+   "dosya": "yama-892d62d-398bc6b.pck",
+   "boyut": 63566672,
+   "sha256": "e242c43e5b5e9aa88dea8a50272c1b8ac487380c367d96969b3347dcd0fef398"
   }
  }
 }
