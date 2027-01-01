@@ -1,45 +1,47 @@
 {
- "surum": "01.01.2027 03:56 · 1ade8eb",
- "commit": "1ade8eb",
+ "surum": "01.01.2027 04:20 · bec0352",
+ "commit": "bec0352",
  "taban": "ecc01a3",
  "motor": "4.7.1",
- "dosya": "yama-1ade8eb-ecc01a3.pck",
- "boyut": 20141412,
- "sha256": "75cd13376983561caafbe417f62a0293ae877c3750deab2472c8d353577eab3c",
+ "dosya": "yama-bec0352-ecc01a3.pck",
+ "boyut": 20142292,
+ "sha256": "d0dd473d1949ec55e36fe014900cf89e3bc88441ef2126c49d7fa0cadfa38cd5",
  "tabanlar": {
   "ecc01a3": {
-   "surum": "01.01.2027 03:56 · 1ade8eb",
-   "commit": "1ade8eb",
+   "surum": "01.01.2027 04:20 · bec0352",
+   "commit": "bec0352",
    "taban": "ecc01a3",
    "motor": "4.7.1",
-   "dosya": "yama-1ade8eb-ecc01a3.pck",
-   "boyut": 20141412,
-   "sha256": "75cd13376983561caafbe417f62a0293ae877c3750deab2472c8d353577eab3c"
+   "dosya": "yama-bec0352-ecc01a3.pck",
+   "boyut": 20142292,
+   "sha256": "d0dd473d1949ec55e36fe014900cf89e3bc88441ef2126c49d7fa0cadfa38cd5"
   },
   "542c191": {
-   "surum": "01.01.2027 03:56 · 1ade8eb",
-   "commit": "1ade8eb",
+   "surum": "01.01.2027 04:20 · bec0352",
+   "commit": "bec0352",
    "taban": "542c191",
    "motor": "4.7.1",
-   "dosya": "yama-1ade8eb-542c191.pck",
-   "boyut": 20010708,
-   "sha256": "c42f39e7759feb7ee4d370a803aecdbdf419509ccf6cb84db4578f38d6d78af8"
+   "dosya": "yama-bec0352-542c191.pck",
+   "boyut": 20011588,
+   "sha256": "bd1181a454252e644b440a92c7dbb2dc6cbe9ec2cee0cb68e27246ac58e2eb1b"
   },
   "deabcb8": {
-   "surum": "01.01.2027 03:56 · 1ade8eb",
-   "commit": "1ade8eb",
+   "surum": "01.01.2027 04:20 · bec0352",
+   "commit": "bec0352",
    "taban": "deabcb8",
    "motor": "4.7.1",
-   "dosya": "yama-1ade8eb-deabcb8.pck",
-   "boyut": 11333192,
-   "sha256": "b999f15d5a15ffbf9b910b96b334e2b309e27108cec52cf6cccc2b976c499b97"
+   "dosya": "yama-bec0352-deabcb8.pck",
+   "boyut": 11338908,
+   "sha256": "b8dc1cae48f12063531ce604c2837e231f572e3a7a66e5e1e4b019be879d1483"
   },
   "1ade8eb": {
-   "surum": "01.01.2027 03:56 · 1ade8eb",
-   "commit": "1ade8eb",
+   "surum": "01.01.2027 04:20 · bec0352",
+   "commit": "bec0352",
    "taban": "1ade8eb",
    "motor": "4.7.1",
-   "dosya": ""
+   "dosya": "yama-bec0352-1ade8eb.pck",
+   "boyut": 808272,
+   "sha256": "5e675255091958a90411aec2f5db1c0415f0ac90196b6959744ce384252c4290"
   }
  }
 }
